@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AVINEXAZ_CHESS_AI"
+rootProject.name = "AVX-CHEES-AI"
 include(":app")
