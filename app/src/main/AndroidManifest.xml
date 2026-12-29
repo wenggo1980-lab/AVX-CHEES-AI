@@ -6,7 +6,7 @@
     <application
         android:allowBackup="true"
         android:label="AVINEXAZ CHESS AI"
-        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:theme=android:theme="@style/AppTheme"
         android:usesCleartextTraffic="true">
 
         <activity
