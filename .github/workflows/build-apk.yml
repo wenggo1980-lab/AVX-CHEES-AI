@@ -1,5 +1,4 @@
-
-name: AVINEXAZ CHESS AI APK Build
+name: AVX CHEES AI
 
 on:
   workflow_dispatch:
